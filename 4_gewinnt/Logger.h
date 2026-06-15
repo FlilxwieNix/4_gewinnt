@@ -1,12 +1,12 @@
 #ifndef LOGGER_H
 #define LOGGER_H
 #include <string>
-// Klasse die den Logger instanzieiert
+// Verwaltet Spielprotokoierung in gamelox.txt (mit Spielername, Spalte)
 class Logger {
-    // isolierter string mit dem Dateinamen
+    
     private:
-    std::string dateiname;
-//Öffentlich für andere Klassen sind Zug speichern, laden und löschen
+    std::string dateiname; //Pfad zur Logdatei
+
     public:
     Logger(std::string dateiname);
     void speichereZug(std::string spielerName, int col);

@@ -2,10 +2,10 @@
 #define SPIELBRETT_H
 
 #include<string>
-// Verwaltet Spielbewtt
+// Verwaltet 6x7 Spielbrett und die Operationen darauf.
 class Spielbrett{
     private:
-    std::string brett[6][7]; //Aufbau Spielbrett
+    std::string brett[6][7]; // 2D-Array. Zeilen A-F, Spalten 1-7, leer" "
 
     public:
     Spielbrett();

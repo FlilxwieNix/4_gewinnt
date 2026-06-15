@@ -2,7 +2,7 @@
 #define SPIELER_H
 
 #include <string>
-
+//Klasse von Spieler. 
 class Spieler{
     private:
     std::string name;

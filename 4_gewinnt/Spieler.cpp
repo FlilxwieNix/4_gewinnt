@@ -5,11 +5,11 @@ Spieler::Spieler(std::string name, std::string symbol){
     this->name=name;
     this->symbol=symbol;
 }
-// holt sich den Namen
+// Gibt Namen des Spielers zurück
 std::string Spieler::getName(){
     return name;
 }
-// Holt sich Symbol
+// Gibt Symbol des Spielers zurück
  std::string Spieler::getSymbol(){
     return symbol;
 }

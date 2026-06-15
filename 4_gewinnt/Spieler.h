@@ -2,10 +2,10 @@
 #define SPIELER_H
 
 #include <string>
-//Klasse von Spieler. 
+//Verwaltet Spieler mit Namen und Symbol 
 class Spieler{
     private:
-    std::string name;
+    std::string name; 
     std::string symbol;
 
     public:

@@ -2,10 +2,10 @@
 #define SPIELBRETT_H
 
 #include<string>
-
+// Verwaltet Spielbewtt
 class Spielbrett{
     private:
-    std::string brett[6][7];
+    std::string brett[6][7]; //Aufbau Spielbrett
 
     public:
     Spielbrett();
